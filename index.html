@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rate your favorite food items with our interactive food rating system. Discover and review delicious meals from various categories.">
+    <meta name="keywords" content="food rating, restaurant reviews, food reviews, meal ratings">
+    <title>Food Rating System - Rate Your Favorite Dishes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <h1>🍽️ Gourmet Rating Hub</h1>
+        <p>Discover, taste, and rate the finest culinary delights</p>
+    </header>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">All Items</button>
+            <button class="filter-btn" data-category="main">Main Course</button>
+            <button class="filter-btn" data-category="appetizer">Appetizers</button>
+            <button class="filter-btn" data-category="dessert">Desserts</button>
+            <button class="filter-btn" data-category="asian">Asian Cuisine</button>
+        </div>
+    </section>
+
+    <!-- Food Grid Container -->
+    <main class="container">
+        <div class="food-grid" id="foodGrid">
+            
+            <!-- Food Card 1: Gourmet Burger -->
+            <article class="food-card" data-category="main">
+                <div class="image-wrapper">
+                    <img src="images/burger.jpg" alt="Gourmet Burger with Premium Toppings" class="food-image" id="img-burger">
+                </div>
+                <div class="food-content">
+                    <div class="food-header">
+                        <div>
+                            <h2 class="food-name">Gourmet Burger</h2>
+                            <span class="food-category">Main Course</span>
+                        </div>
+                    </div>
+                    <p class="food-description">
+                        Juicy Angus beef patty topped with aged cheddar, crispy bacon, caramelized onions, and our signature sauce on a brioche bun.
+                    </p>
+                    <div class="rating-section">
+                        <div class="rating-label">Your Rating</div>
+                        <div class="stars" data-food-id="burger">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                            <span class="rating-value">0/5</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Food Card 2: Margherita Pizza -->
+            <article class="food-card" data-category="main">
+                <div class="image-wrapper">
+                    <img src="images/pizza.jpg" alt="Authentic Margherita Pizza" class="food-image" id="img-pizza">
+                </div>
+                <div class="food-content">
+                    <div class="food-header">
+                        <div>
+                            <h2 class="food-name">Margherita Pizza</h2>
+                            <span class="food-category">Main Course</span>
+                        </div>
+                    </div>
+                    <p class="food-description">
+                        Authentic Italian pizza with fresh mozzarella, San Marzano tomatoes, basil, and extra virgin olive oil on a wood-fired crust.
+                    </p>
+                    <div class="rating-section">
+                        <div class="rating-label">Your Rating</div>
+                        <div class="stars" data-food-id="pizza">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                            <span class="rating-value">0/5</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Food Card 3: Caesar Salad -->
+            <article class="food-card" data-category="appetizer">
+                <div class="image-wrapper">
+                    <img src="images/salad.jpg" alt="Fresh Caesar Salad" class="food-image" id="img-salad">
+                </div>
+                <div class="food-content">
+                    <div class="food-header">
+                        <div>
+                            <h2 class="food-name">Caesar Salad</h2>
+                            <span class="food-category">Appetizer</span>
+                        </div>
+                    </div>
+                    <p class="food-description">
+                        Crisp romaine lettuce, house-made Caesar dressing, parmesan shavings, and garlic croutons with a hint of anchovy.
+                    </p>
+                    <div class="rating-section">
+                        <div class="rating-label">Your Rating</div>
+                        <div class="stars" data-food-id="salad">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                            <span class="rating-value">0/5</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Food Card 4: Chocolate Cake -->
+            <article class="food-card" data-category="dessert">
+                <div class="image-wrapper">
+                    <img src="images/cake.jpg" alt="Decadent Chocolate Cake" class="food-image" id="img-cake">
+                </div>
+                <div class="food-content">
+                    <div class="food-header">
+                        <div>
+                            <h2 class="food-name">Chocolate Cake</h2>
+                            <span class="food-category">Dessert</span>
+                        </div>
+                    </div>
+                    <p class="food-description">
+                        Rich, moist chocolate layers with velvety ganache frosting, topped with chocolate shavings and a raspberry coulis.
+                    </p>
+                    <div class="rating-section">
+                        <div class="rating-label">Your Rating</div>
+                        <div class="stars" data-food-id="cake">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                            <span class="rating-value">0/5</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Food Card 5: Sushi Platter -->
+            <article class="food-card" data-category="asian">
+                <div class="image-wrapper">
+                    <img src="images/sushi.jpg" alt="Premium Sushi Platter" class="food-image" id="img-sushi">
+                </div>
+                <div class="food-content">
+                    <div class="food-header">
+                        <div>
+                            <h2 class="food-name">Sushi Platter</h2>
+                            <span class="food-category">Asian Cuisine</span>
+                        </div>
+                    </div>
+                    <p class="food-description">
+                        Assorted premium sushi featuring fresh salmon, tuna, and eel nigiri, accompanied by California and spicy tuna rolls.
+                    </p>
+                    <div class="rating-section">
+                        <div class="rating-label">Your Rating</div>
+                        <div class="stars" data-food-id="sushi">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                            <span class="rating-value">0/5</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Food Card 6: Pasta Carbonara -->
+            <article class="food-card" data-category="main">
+                <div class="image-wrapper">
+                    <img src="images/pasta.jpg" alt="Creamy Pasta Carbonara" class="food-image" id="img-pasta">
+                </div>
+                <div class="food-content">
+                    <div class="food-header">
+                        <div>
+                            <h2 class="food-name">Pasta Carbonara</h2>
+                            <span class="food-category">Main Course</span>
+                        </div>
+                    </div>
+                    <p class="food-description">
+                        Classic Roman pasta with crispy guanciale, egg yolk, pecorino romano, and black pepper creating a silky, rich sauce.
+                    </p>
+                    <div class="rating-section">
+                        <div class="rating-label">Your Rating</div>
+                        <div class="stars" data-food-id="pasta">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                            <span class="rating-value">0/5</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
